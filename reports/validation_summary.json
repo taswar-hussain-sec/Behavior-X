@@ -1,0 +1,16 @@
+{
+  "archive": "5fb217e0e1273017a6789c5c7ebcc00eed624f2f6426c284da2077a88e270420",
+  "events": 123106708,
+  "files": 168593,
+  "overlap": 0,
+  "passed": true,
+  "peak_bytes": 375963648,
+  "role_overlap": 0,
+  "seconds": 259.08263462500054,
+  "shards": 169,
+  "splits": {
+    "0": 118015,
+    "1": 25289,
+    "2": 25289
+  }
+}

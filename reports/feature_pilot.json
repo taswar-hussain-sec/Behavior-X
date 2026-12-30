@@ -1,0 +1,72 @@
+{
+  "counts": {
+    "attempts": 30000,
+    "manifest": 2000,
+    "nulls": 21108,
+    "probes1": 27642,
+    "probes5": 19680,
+    "profiles1": 1995,
+    "profiles5": 1994,
+    "vectors": 29668
+  },
+  "participant_overlap": 0,
+  "passed": true,
+  "peak_bytes": 442875904,
+  "pilot": {
+    "attempts_s": 36591.05906549573,
+    "bytes": 6988888,
+    "config": "662e692971fcc17fffe15fb64c275c8e6d7a9517e1ccc03c76ff3ace293fc91e",
+    "counts": {
+      "attempts": 30000,
+      "excluded1_1": 3,
+      "excluded1_2": 2,
+      "excluded5_1": 6,
+      "excluded5_2": 0,
+      "manifest": 2000,
+      "nulls": 21108,
+      "probes1": 27642,
+      "probes5": 19680,
+      "profiles1": 1995,
+      "profiles5": 1994,
+      "reason1": 18,
+      "reason2": 314,
+      "reason3": 0,
+      "vectors": 29668
+    },
+    "features": 58,
+    "peak_bytes": 408043520,
+    "people_s": 2439.4039376997152,
+    "projected_bytes": 589138797,
+    "projected_seconds": 69.11237511528253,
+    "seconds": 0.8198724159992707,
+    "shards": 3,
+    "source": "46e81d552805b98e148e1e0bf55117b47efbcbfe9cdd5dc576e6823abce7188d"
+  },
+  "resume_identical": true,
+  "role_overlap": 0,
+  "seconds": 0.45619545800036576,
+  "split_columns": "people profiles1 probes1 profiles5 probes5",
+  "splits": [
+    [
+      2000,
+      1995,
+      27642,
+      1994,
+      19680
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ]
+}

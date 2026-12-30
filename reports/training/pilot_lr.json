@@ -1,0 +1,22 @@
+{
+  "n": 120000,
+  "seconds": 0.4867305000007036,
+  "model_bytes": 3379,
+  "params": {
+    "C": 1.0,
+    "class_weight": null,
+    "dual": false,
+    "fit_intercept": true,
+    "intercept_scaling": 1,
+    "l1_ratio": 0.0,
+    "max_iter": 350,
+    "n_jobs": null,
+    "penalty": "deprecated",
+    "random_state": 42,
+    "solver": "lbfgs",
+    "tol": 1e-06,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "projected_seconds": 9.382428034563562
+}

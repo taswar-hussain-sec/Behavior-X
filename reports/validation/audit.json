@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "source_match": true,
+  "models": {
+    "lr": {
+      "score_hash": "b2540731215e02a8c6fec7239fdafc24ad4f590f7ee8124baeb394fb8f218ee3",
+      "verified_points": 5
+    },
+    "hist": {
+      "score_hash": "c35d54eeb1cbbb779f31594bb67b8f2ff2c7d2193c922a44f2d7322669ef6994",
+      "verified_points": 5
+    },
+    "xgb": {
+      "score_hash": "8d3dd179729329e052abfebff123ab204c0cb07fc074ce482a59c104da1916e6",
+      "verified_points": 5
+    },
+    "forest": {
+      "score_hash": "a6b633ff6030d6e36ce90409c99b28aa3b1c56cba4ee6c5eb5cc6681f2684ce6",
+      "verified_points": 5
+    },
+    "lr_ind": {
+      "score_hash": "16f726e03dbe02c33209458cd829929a65e7e04e48a65268ff225a7f82c4466c",
+      "verified_points": 5
+    },
+    "xgb7": {
+      "score_hash": "b354c0ac9e58b66461c7f87fabe79f3baf9949f44dd2e64a6fa5df3479b308d4",
+      "verified_points": 5
+    },
+    "lr_one": {
+      "score_hash": "429efbb27dc30f41c6bbe02c105ad13d2fcb72ead272b89b4f5fabc0e96f6f4f",
+      "verified_points": 5
+    },
+    "lr_five": {
+      "score_hash": "7094c9912bf5b11b45af2cd3127162d0b8b9796d48f4fffba7b08f3b27099b55",
+      "verified_points": 5
+    },
+    "lr_matched": {
+      "score_hash": "b4f3d357581bc61eb528d6876b2a174940a793a47ed977cab811b4ce46f35ef4",
+      "verified_points": 5
+    },
+    "lr_drop": {
+      "score_hash": "fe3b6938edfd030e6187ff459796e815df656af90a705fb8638f03520c2e0d21",
+      "verified_points": 5
+    }
+  }
+}

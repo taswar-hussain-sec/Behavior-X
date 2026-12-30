@@ -1,0 +1,32 @@
+{
+  "bytes": 1270641455,
+  "config": "b8cfe26061299f5c264beb4abeb92ae1a9180a6786a7871ee14cda201e3385d5",
+  "dimensions": 58,
+  "pairs_s": 162182.2667489527,
+  "partitions": {
+    "test": {
+      "common_probes": 247357,
+      "genuine": 247818,
+      "impostor": 247818,
+      "nulls": 414396,
+      "profiles": 25215
+    },
+    "train": {
+      "common_probes": 1155558,
+      "genuine": 1156586,
+      "impostor": 1156586,
+      "nulls": 1918208,
+      "profiles": 117617
+    },
+    "validation": {
+      "common_probes": 247708,
+      "genuine": 248008,
+      "impostor": 248008,
+      "nulls": 412264,
+      "profiles": 25203
+    }
+  },
+  "peak_bytes": 742735872,
+  "seconds": 20.377221667000413,
+  "source": "e53c4f2a973efca546f362ccf991db0118f66bd6f4e31b1066cb65689f58c4c8"
+}

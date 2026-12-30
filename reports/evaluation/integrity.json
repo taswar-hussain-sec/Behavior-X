@@ -1,0 +1,9 @@
+{
+  "frozen_hash": "b72ae13cf81e1aefe06ce5d80bd1bc56a891e4f15f6bde02785565bdbb6923df",
+  "training_unchanged": true,
+  "source_files_checked": 1014,
+  "score_shards": 169,
+  "images": 9,
+  "metrics_sha256": "9d091e58ddbc34dec1247893146f337217d3622ad069f70c661f37cbc20861b3",
+  "peak_bytes": 79544320
+}

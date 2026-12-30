@@ -1,0 +1,45 @@
+{
+  "duplicate_pairs": 0,
+  "participant_overlap": 0,
+  "partitions": {
+    "test": {
+      "common_probes": 247357,
+      "genuine": 247818,
+      "impostor": 247818,
+      "nulls": 414396,
+      "profile_uses": {
+        "10": 20883,
+        "9": 4332
+      },
+      "profiles": 25215
+    },
+    "train": {
+      "common_probes": 1155558,
+      "genuine": 1156586,
+      "impostor": 1156586,
+      "nulls": 1918208,
+      "profile_uses": {
+        "10": 98033,
+        "9": 19584
+      },
+      "profiles": 117617
+    },
+    "validation": {
+      "common_probes": 247708,
+      "genuine": 248008,
+      "impostor": 248008,
+      "nulls": 412264,
+      "profile_uses": {
+        "10": 21181,
+        "9": 4022
+      },
+      "profiles": 25203
+    }
+  },
+  "passed": true,
+  "peak_bytes": 817528832,
+  "replay": true,
+  "role_overlap": 0,
+  "seconds": 14.787646832999599,
+  "source_unchanged": true
+}

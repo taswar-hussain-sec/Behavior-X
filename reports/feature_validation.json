@@ -1,0 +1,41 @@
+{
+  "counts": {
+    "attempts": 2528895,
+    "manifest": 168593,
+    "nulls": 1933382,
+    "probes1": 2324141,
+    "probes5": 1652412,
+    "profiles1": 168272,
+    "profiles5": 168035,
+    "vectors": 2493959
+  },
+  "participant_overlap": 0,
+  "passed": true,
+  "peak_bytes": 860192768,
+  "role_overlap": 0,
+  "seconds": 15.112738292000358,
+  "split_columns": "people profiles1 probes1 profiles5 probes5",
+  "splits": [
+    [
+      118015,
+      117802,
+      1626948,
+      117617,
+      1156586
+    ],
+    [
+      25289,
+      25236,
+      348728,
+      25203,
+      248008
+    ],
+    [
+      25289,
+      25234,
+      348465,
+      25215,
+      247818
+    ]
+  ]
+}

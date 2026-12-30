@@ -1,0 +1,30 @@
+{
+  "attempts_s": 57768.35392237199,
+  "bytes": 577508578,
+  "config": "662e692971fcc17fffe15fb64c275c8e6d7a9517e1ccc03c76ff3ace293fc91e",
+  "counts": {
+    "attempts": 2528895,
+    "excluded1_1": 223,
+    "excluded1_2": 98,
+    "excluded5_1": 558,
+    "excluded5_2": 0,
+    "manifest": 168593,
+    "nulls": 1933382,
+    "probes1": 2324141,
+    "probes5": 1652412,
+    "profiles1": 168272,
+    "profiles5": 168035,
+    "reason1": 1136,
+    "reason2": 33800,
+    "reason3": 0,
+    "vectors": 2493959
+  },
+  "features": 58,
+  "peak_bytes": 886800384,
+  "people_s": 3851.2235948247994,
+  "projected_bytes": 577508578,
+  "projected_seconds": 43.776476709000235,
+  "seconds": 43.776476709000235,
+  "shards": 169,
+  "source": "d624fe477bd3640363021078192a585354cd53ece57b4cff0dce8ad0c65b36ee"
+}

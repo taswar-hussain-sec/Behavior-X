@@ -1,0 +1,188 @@
+{
+  "name": "lr_one",
+  "variant": "one",
+  "params": {
+    "C": 1.0,
+    "class_weight": null,
+    "dual": false,
+    "fit_intercept": true,
+    "intercept_scaling": 1,
+    "l1_ratio": 0.0,
+    "max_iter": 350,
+    "n_jobs": null,
+    "penalty": "deprecated",
+    "random_state": 42,
+    "solver": "lbfgs",
+    "tol": 1e-06,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "versions": {
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.2.0",
+    "pyarrow": "27.0.0",
+    "joblib": "1.6.0",
+    "polars": "2.2.0",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2",
+    "psutil": "7.2.2",
+    "python": "3.11.18"
+  },
+  "seed": 42,
+  "input_hash": "e3f39010adaad3cd51ff2a0350c5124d326bf7d9f12c6a79962caf1ea65e6a99",
+  "schema_hash": "beb82fd87e4981f2a6670431ab941d49283c506eb53dce5b9dfdeaf990420a7a",
+  "training": {
+    "n": 2311116,
+    "roc_auc": 0.9320180257093088,
+    "average_precision": 0.9224209713663127,
+    "eer": 0.14449296357257707,
+    "at_validation_threshold": {
+      "threshold": 0.4711153209209442,
+      "matrix": [
+        [
+          959051,
+          196507
+        ],
+        [
+          131743,
+          1023815
+        ]
+      ],
+      "accuracy": 0.8579690504500855,
+      "balanced_accuracy": 0.8579690504500856,
+      "precision": 0.8389711895712771,
+      "recall": 0.8859918757864166,
+      "specificity": 0.8299462251137546,
+      "f1": 0.861840665353469,
+      "far": 0.17005377488624543,
+      "frr": 0.11400812421358339
+    }
+  },
+  "validation": {
+    "n": 495416,
+    "roc_auc": 0.932492391095798,
+    "average_precision": 0.9224576939739418,
+    "eer": 0.14377815815395548,
+    "points": {
+      "balanced": {
+        "threshold": 0.4711153209209442,
+        "matrix": [
+          [
+            205468,
+            42240
+          ],
+          [
+            27653,
+            220055
+          ]
+        ],
+        "accuracy": 0.8589205839133173,
+        "balanced_accuracy": 0.8589205839133173,
+        "precision": 0.8389599496749843,
+        "recall": 0.8883645259741308,
+        "specificity": 0.8294766418525037,
+        "f1": 0.8629557081036778,
+        "far": 0.17052335814749625,
+        "frr": 0.11163547402586917
+      },
+      "eer_point": {
+        "threshold": 0.540730893611908,
+        "matrix": [
+          [
+            212093,
+            35615
+          ],
+          [
+            35615,
+            212093
+          ]
+        ],
+        "accuracy": 0.8562218418460446,
+        "balanced_accuracy": 0.8562218418460446,
+        "precision": 0.8562218418460446,
+        "recall": 0.8562218418460446,
+        "specificity": 0.8562218418460446,
+        "f1": 0.8562218418460446,
+        "far": 0.14377815815395548,
+        "frr": 0.14377815815395548
+      },
+      "far5": {
+        "threshold": 0.8259450197219849,
+        "matrix": [
+          [
+            235323,
+            12385
+          ],
+          [
+            96276,
+            151432
+          ]
+        ],
+        "accuracy": 0.7806671564907068,
+        "balanced_accuracy": 0.7806671564907068,
+        "precision": 0.9243973458188101,
+        "recall": 0.6113326981768856,
+        "specificity": 0.9500016148045279,
+        "f1": 0.7359552882570926,
+        "far": 0.04999838519547209,
+        "frr": 0.3886673018231143
+      },
+      "far1": {
+        "threshold": 0.9539696574211121,
+        "matrix": [
+          [
+            245231,
+            2477
+          ],
+          [
+            175551,
+            72157
+          ]
+        ],
+        "accuracy": 0.6406494743811262,
+        "balanced_accuracy": 0.6406494743811262,
+        "precision": 0.9668113728327572,
+        "recall": 0.2912986258013468,
+        "specificity": 0.9900003229609056,
+        "f1": 0.4477046118718628,
+        "far": 0.009999677039094417,
+        "frr": 0.7087013741986532
+      },
+      "default": {
+        "threshold": 0.5,
+        "matrix": [
+          [
+            208259,
+            39449
+          ],
+          [
+            30847,
+            216861
+          ]
+        ],
+        "accuracy": 0.8581071261323817,
+        "balanced_accuracy": 0.8581071261323816,
+        "precision": 0.8460887206897897,
+        "recall": 0.8754703118187543,
+        "specificity": 0.840743940446009,
+        "f1": 0.8605287906384296,
+        "far": 0.159256059553991,
+        "frr": 0.12452968818124566
+      }
+    }
+  },
+  "fit_s": 8.188093833001403,
+  "validation_s": 0.30788429099993664,
+  "latency_ms": 0.13541699991037603,
+  "batch1024_ms": 0.4604580008162884,
+  "warnings": [],
+  "dimensions": 58,
+  "iterations": 55,
+  "indicator_indices": [],
+  "best_iteration": null,
+  "model_bytes": 4913,
+  "model_hash": "ecfeeb3b40528dfcdd5e8c1ca883bf178a8133f7e72ff863c4bcd2d3df5596f2",
+  "reload_max_error": 0.0
+}

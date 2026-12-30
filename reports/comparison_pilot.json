@@ -1,0 +1,42 @@
+{
+  "byte_identical_resume": true,
+  "duplicate_pairs": 0,
+  "participant_overlap": 0,
+  "partitions": {
+    "train": {
+      "common_probes": 20384,
+      "genuine": 20422,
+      "impostor": 20422,
+      "nulls": 30681,
+      "profile_uses": {
+        "10": 1801,
+        "9": 268
+      },
+      "profiles": 2069
+    }
+  },
+  "passed": true,
+  "peak_bytes": 275365888,
+  "pilot": {
+    "bytes": 15455764,
+    "config": "b8cfe26061299f5c264beb4abeb92ae1a9180a6786a7871ee14cda201e3385d5",
+    "dimensions": 58,
+    "pairs_s": 92032.5248134465,
+    "partitions": {
+      "train": {
+        "common_probes": 20384,
+        "genuine": 20422,
+        "impostor": 20422,
+        "nulls": 30681,
+        "profiles": 2069
+      }
+    },
+    "peak_bytes": 232931328,
+    "seconds": 0.44379962499988324,
+    "source": "61e22bd9f1cacff057d9a7cbf1678b7d66d4ce4e1dfa0fe292bf7ad9733d7266"
+  },
+  "replay": true,
+  "role_overlap": 0,
+  "seconds": 0.3755490000003192,
+  "source_unchanged": true
+}

@@ -1,0 +1,73 @@
+{
+  "benchmark": {
+    "allocated_bytes": 18530304,
+    "archive": "5fb217e0e1273017a6789c5c7ebcc00eed624f2f6426c284da2077a88e270420",
+    "attempts_distribution": {
+      "15": 2000
+    },
+    "config": "71d430c19844734de72efc51971c1779443892e8d3e72120cd3c7511c2f41377",
+    "events_s": 198481.19842222254,
+    "files": 168593,
+    "files_s": 271.4642175888857,
+    "parquet_bytes": 17703665,
+    "peak_bytes": 319848448,
+    "pilot": true,
+    "processed": 2000,
+    "projected_bytes": 1492356996,
+    "projected_seconds": 621.0505439627509,
+    "retention_pct": 99.99842716114897,
+    "seconds": 7.3674535000000105,
+    "shards": 2,
+    "splits": {
+      "0": 1400,
+      "1": 300,
+      "2": 300
+    },
+    "totals": {
+      "ambiguous_section": 18938,
+      "attempts": 30000,
+      "conflicting_id": 0,
+      "duplicate": 0,
+      "eligible": 2000,
+      "empty_file": 0,
+      "encoding": 675,
+      "excluded": 23,
+      "gap_before": 21,
+      "invalid_numeric": 9,
+      "long_hold": 2282,
+      "long_pause": 4031,
+      "malformed": 4,
+      "missing_letter": 131027,
+      "missing_timestamp": 0,
+      "negative_hold": 10,
+      "qualifying": 30000,
+      "raw": 1462324,
+      "reordered": 0,
+      "rollover": 338941,
+      "section_id_inversions": 89,
+      "singleton": 0,
+      "source_reversals": 0,
+      "tied_press": 98,
+      "valid": 1462301,
+      "wrong_owner": 0,
+      "zero_hold": 78
+    }
+  },
+  "validation": {
+    "archive": "5fb217e0e1273017a6789c5c7ebcc00eed624f2f6426c284da2077a88e270420",
+    "events": 1462301,
+    "files": 2000,
+    "overlap": 0,
+    "passed": true,
+    "peak_bytes": 270794752,
+    "resume_identical": true,
+    "role_overlap": 0,
+    "seconds": 5.154715374999796,
+    "shards": 2,
+    "splits": {
+      "0": 1400,
+      "1": 300,
+      "2": 300
+    }
+  }
+}

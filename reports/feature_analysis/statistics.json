@@ -1,0 +1,738 @@
+{
+  "constant": [],
+  "features": {
+    "burst_median": {
+      "between_sd": 12.33486220858496,
+      "maximum": 311.0,
+      "mean_abs_1_to_5": 6.629641123307005,
+      "mean_abs_3_to_5": 2.93609767295544,
+      "minimum": 1.0,
+      "missing": 0,
+      "participants": 117858,
+      "stability_n": 117617,
+      "within_rms_sd": 11.682293296806815
+    },
+    "burst_std": {
+      "between_sd": 2.9752279650391613,
+      "maximum": 151.95805342264686,
+      "mean_abs_1_to_5": 3.5932187387400125,
+      "mean_abs_3_to_5": 1.573904351387565,
+      "minimum": 0.0,
+      "missing": 0,
+      "participants": 117858,
+      "stability_n": 117617,
+      "within_rms_sd": 6.043519184912295
+    },
+    "flight_iqr": {
+      "between_sd": 102.43044243342347,
+      "maximum": 3880.0,
+      "mean_abs_1_to_5": 29.07682350340512,
+      "mean_abs_3_to_5": 12.50108402696889,
+      "minimum": 0.0,
+      "missing": 0,
+      "participants": 117858,
+      "stability_n": 117617,
+      "within_rms_sd": 52.93703494049843
+    },
+    "flight_mad": {
+      "between_sd": 36.84536354515814,
+      "maximum": 1767.0,
+      "mean_abs_1_to_5": 11.071622299497522,
+      "mean_abs_3_to_5": 4.8515945824158075,
+      "minimum": 0.0,
+      "missing": 0,
+      "participants": 117858,
+      "stability_n": 117617,
+      "within_rms_sd": 19.831669388582014
+    },
+    "flight_max": {
+      "between_sd": 674.6425511425618,
+      "maximum": 49738.0,
+      "mean_abs_1_to_5": 430.9900014453693,
+      "mean_abs_3_to_5": 122.1142351870903,
+      "minimum": -32.0,
+      "missing": 0,
+      "participants": 117858,
+      "stability_n": 117617,
+      "within_rms_sd": 1058.2076684205906
+    },
+    "flight_mean": {
+      "between_sd": 110.54370925978795,
+      "maximum": 4919.755102040816,
+      "mean_abs_1_to_5": 26.500289704471474,
+      "mean_abs_3_to_5": 10.498574729432157,
+      "minimum": -1588.4074074074074,
+      "missing": 0,
+      "participants": 117858,
+      "stability_n": 117617,
+      "within_rms_sd": 47.70087435987441
+    },
+    "flight_median": {
+      "between_sd": 71.39981587630298,
+      "maximum": 2903.0,
+      "mean_abs_1_to_5": 14.693726247056123,
+      "mean_abs_3_to_5": 6.5064914085548855,
+      "minimum": -106.5,
+      "missing": 0,
+      "participants": 117858,
+      "stability_n": 117617,
+      "within_rms_sd": 25.952111132925967
+    },
+    "flight_min": {
+      "between_sd": 325.8203727882493,
+      "maximum": 648.0,
+      "mean_abs_1_to_5": 59.55163794349456,
+      "mean_abs_3_to_5": 16.722548611170154,
+      "minimum": -48679.0,
+      "missing": 0,
+      "participants": 117858,
+      "stability_n": 117617,
+      "within_rms_sd": 840.8315178482741
+    },
+    "flight_p10": {
+      "between_sd": 41.27893187511955,
+      "maximum": 966.7,
+      "mean_abs_1_to_5": 11.093746652269651,
+      "mean_abs_3_to_5": 4.6599258610575,
+      "minimum": -3109.5,
+      "missing": 0,
+      "participants": 117858,
+      "stability_n": 117617,
+      "within_rms_sd": 19.26684540832743
+    },
+    "flight_p25": {
+      "between_sd": 49.21331742741569,
+      "maximum": 1656.0,
+      "mean_abs_1_to_5": 10.480121921150854,
+      "mean_abs_3_to_5": 4.616556280129573,
+      "minimum": -528.25,
+      "missing": 0,
+      "participants": 117858,
+      "stability_n": 117617,
+      "within_rms_sd": 17.14422351942641
+    },
+    "flight_p75": {
+      "between_sd": 140.72934849592636,
+      "maximum": 5536.0,
+      "mean_abs_1_to_5": 31.313536733635445,
+      "mean_abs_3_to_5": 13.510181351335266,
+      "minimum": -67.0,
+      "missing": 0,
+      "participants": 117858,
+      "stability_n": 117617,
+      "within_rms_sd": 56.59231434815508
+    },
+    "flight_p90": {
+      "between_sd": 241.15771929637188,
+      "maximum": 9530.400000000012,
+      "mean_abs_1_to_5": 66.00102791263167,
+      "mean_abs_3_to_5": 28.097857452579145,
+      "minimum": -46.49999999999999,
+      "missing": 0,
+      "participants": 117858,
+      "stability_n": 117617,
+      "within_rms_sd": 109.0703748226978
+    },
+    "flight_std": {
+      "between_sd": 128.9696459228784,
+      "maximum": 9020.458958308358,
+      "mean_abs_1_to_5": 62.37838613403892,
+      "mean_abs_3_to_5": 19.091723184090718,
+      "minimum": 15.14154668407951,
+      "missing": 0,
+      "participants": 117858,
+      "stability_n": 117617,
+      "within_rms_sd": 172.9101836310425
+    },
+    "hold_cv": {
+      "between_sd": 0.24099164748839583,
+      "maximum": 9.561208136649597,
+      "mean_abs_1_to_5": 0.1703400362355867,
+      "mean_abs_3_to_5": 0.058619301116776656,
+      "minimum": 0.06293686929030891,
+      "missing": 0,
+      "participants": 117858,
+      "stability_n": 117617,
+      "within_rms_sd": 0.460274927946816
+    },
+    "hold_iqr": {
+      "between_sd": 10.95936914361928,
+      "maximum": 907.0,
+      "mean_abs_1_to_5": 5.440340256935647,
+      "mean_abs_3_to_5": 2.3348134198287664,
+      "minimum": 0.0,
+      "missing": 0,
+      "participants": 117858,
+      "stability_n": 117617,
+      "within_rms_sd": 8.347780159186268
+    },
+    "hold_mad": {
+      "between_sd": 5.463951226486363,
+      "maximum": 131.0,
+      "mean_abs_1_to_5": 2.679735922528206,
+      "mean_abs_3_to_5": 1.1501738694236376,
+      "minimum": 0.0,
+      "missing": 0,
+      "participants": 117858,
+      "stability_n": 117617,
+      "within_rms_sd": 4.223186603645835
+    },
+    "hold_max": {
+      "between_sd": 650.6110654133956,
+      "maximum": 57559.0,
+      "mean_abs_1_to_5": 198.45820757203467,
+      "mean_abs_3_to_5": 59.42977630784665,
+      "minimum": 3.0,
+      "missing": 0,
+      "participants": 117858,
+      "stability_n": 117617,
+      "within_rms_sd": 1612.8230020302578
+    },
+    "hold_mean": {
+      "between_sd": 27.71732844729935,
+      "maximum": 3081.464285714286,
+      "mean_abs_1_to_5": 8.706477620639891,
+      "mean_abs_3_to_5": 3.1468803654443183,
+      "minimum": 1.469387755102041,
+      "missing": 0,
+      "participants": 117858,
+      "stability_n": 117617,
+      "within_rms_sd": 38.65692298792329
+    },
+    "hold_median": {
+      "between_sd": 22.58737443265704,
+      "maximum": 292.0,
+      "mean_abs_1_to_5": 4.796079648350154,
+      "mean_abs_3_to_5": 2.041924211636073,
+      "minimum": 0.0,
+      "missing": 0,
+      "participants": 117858,
+      "stability_n": 117617,
+      "within_rms_sd": 7.250165443793727
+    },
+    "hold_min": {
+      "between_sd": 13.511479530260978,
+      "maximum": 223.0,
+      "mean_abs_1_to_5": 10.251171174235017,
+      "mean_abs_3_to_5": 4.262530076434529,
+      "minimum": 0.0,
+      "missing": 0,
+      "participants": 117858,
+      "stability_n": 117617,
+      "within_rms_sd": 14.204735942828746
+    },
+    "hold_p10": {
+      "between_sd": 16.243777573359846,
+      "maximum": 250.0,
+      "mean_abs_1_to_5": 5.048718297525015,
+      "mean_abs_3_to_5": 2.138961204587773,
+      "minimum": 0.0,
+      "missing": 0,
+      "participants": 117858,
+      "stability_n": 117617,
+      "within_rms_sd": 7.7467015016192
+    },
+    "hold_p25": {
+      "between_sd": 19.098406261817335,
+      "maximum": 263.5,
+      "mean_abs_1_to_5": 4.5112164908134025,
+      "mean_abs_3_to_5": 1.9255528537541342,
+      "minimum": 0.0,
+      "missing": 0,
+      "participants": 117858,
+      "stability_n": 117617,
+      "within_rms_sd": 6.959835561924024
+    },
+    "hold_p75": {
+      "between_sd": 26.270090132956643,
+      "maximum": 928.5,
+      "mean_abs_1_to_5": 6.11008612700545,
+      "mean_abs_3_to_5": 2.5961340622529057,
+      "minimum": 0.0,
+      "missing": 0,
+      "participants": 117858,
+      "stability_n": 117617,
+      "within_rms_sd": 9.170469505649027
+    },
+    "hold_p90": {
+      "between_sd": 31.340944168791705,
+      "maximum": 3909.199999999999,
+      "mean_abs_1_to_5": 10.712395317003493,
+      "mean_abs_3_to_5": 4.114508106821294,
+      "minimum": 2.0,
+      "missing": 0,
+      "participants": 117858,
+      "stability_n": 117617,
+      "within_rms_sd": 21.293401265904066
+    },
+    "hold_rmad": {
+      "between_sd": 0.038328375665669996,
+      "maximum": 1.0,
+      "mean_abs_1_to_5": 0.024700181633613743,
+      "mean_abs_3_to_5": 0.010695754260041613,
+      "minimum": 0.0,
+      "missing": 6,
+      "participants": 117858,
+      "stability_n": 117617,
+      "within_rms_sd": 0.03843885671967143
+    },
+    "hold_std": {
+      "between_sd": 92.68853359288602,
+      "maximum": 10804.339777813302,
+      "mean_abs_1_to_5": 28.38081502598943,
+      "mean_abs_3_to_5": 8.465830902671096,
+      "minimum": 0.5384043248274661,
+      "missing": 0,
+      "participants": 117858,
+      "stability_n": 117617,
+      "within_rms_sd": 228.77910683096687
+    },
+    "iki_cv": {
+      "between_sd": 0.15982024759542943,
+      "maximum": 7.4451307838605425,
+      "mean_abs_1_to_5": 0.17709379225630195,
+      "mean_abs_3_to_5": 0.058599513243697915,
+      "minimum": 0.11263460495271135,
+      "missing": 0,
+      "participants": 117858,
+      "stability_n": 117617,
+      "within_rms_sd": 0.3239822673878412
+    },
+    "iki_iqr": {
+      "between_sd": 107.28008542837654,
+      "maximum": 3920.0,
+      "mean_abs_1_to_5": 29.361822695698752,
+      "mean_abs_3_to_5": 12.546872475917597,
+      "minimum": 2.0,
+      "missing": 0,
+      "participants": 117858,
+      "stability_n": 117617,
+      "within_rms_sd": 53.61049609054756
+    },
+    "iki_mad": {
+      "between_sd": 38.11670668758012,
+      "maximum": 1719.0,
+      "mean_abs_1_to_5": 10.23069794332452,
+      "mean_abs_3_to_5": 4.427187396379775,
+      "minimum": 0.0,
+      "missing": 0,
+      "participants": 117858,
+      "stability_n": 117617,
+      "within_rms_sd": 19.140341222060485
+    },
+    "iki_max": {
+      "between_sd": 759.6680932169772,
+      "maximum": 49859.0,
+      "mean_abs_1_to_5": 484.02332145863267,
+      "mean_abs_3_to_5": 136.2133790183392,
+      "minimum": 38.0,
+      "missing": 0,
+      "participants": 117858,
+      "stability_n": 117617,
+      "within_rms_sd": 1461.5301437951541
+    },
+    "iki_mean": {
+      "between_sd": 115.07476474733438,
+      "maximum": 5054.2040816326535,
+      "mean_abs_1_to_5": 27.929486161017003,
+      "mean_abs_3_to_5": 10.879167812346537,
+      "minimum": 23.855263157894736,
+      "missing": 0,
+      "participants": 117858,
+      "stability_n": 117617,
+      "within_rms_sd": 53.63196431778446
+    },
+    "iki_median": {
+      "between_sd": 74.65044667997357,
+      "maximum": 2967.0,
+      "mean_abs_1_to_5": 13.833166123944668,
+      "mean_abs_3_to_5": 6.080847156448472,
+      "minimum": 0.0,
+      "missing": 0,
+      "participants": 117858,
+      "stability_n": 117617,
+      "within_rms_sd": 25.61077476426309
+    },
+    "iki_min": {
+      "between_sd": 28.04354745109885,
+      "maximum": 720.0,
+      "mean_abs_1_to_5": 13.353171735378389,
+      "mean_abs_3_to_5": 5.673950194274637,
+      "minimum": 0.0,
+      "missing": 0,
+      "participants": 117858,
+      "stability_n": 117617,
+      "within_rms_sd": 20.2333751407538
+    },
+    "iki_p10": {
+      "between_sd": 37.50335921843819,
+      "maximum": 1077.5,
+      "mean_abs_1_to_5": 8.064461769982229,
+      "mean_abs_3_to_5": 3.457814771674162,
+      "minimum": 0.0,
+      "missing": 0,
+      "participants": 117858,
+      "stability_n": 117617,
+      "within_rms_sd": 12.658145053975366
+    },
+    "iki_p25": {
+      "between_sd": 47.31275372589441,
+      "maximum": 1776.0,
+      "mean_abs_1_to_5": 8.762708622052935,
+      "mean_abs_3_to_5": 3.863506125815146,
+      "minimum": 0.0,
+      "missing": 0,
+      "participants": 117858,
+      "stability_n": 117617,
+      "within_rms_sd": 14.848347568429455
+    },
+    "iki_p75": {
+      "between_sd": 148.23836495670122,
+      "maximum": 5696.0,
+      "mean_abs_1_to_5": 32.241701879830295,
+      "mean_abs_3_to_5": 13.852249249683295,
+      "minimum": 11.0,
+      "missing": 0,
+      "participants": 117858,
+      "stability_n": 117617,
+      "within_rms_sd": 57.91406760781957
+    },
+    "iki_p90": {
+      "between_sd": 247.76129835548724,
+      "maximum": 9624.000000000013,
+      "mean_abs_1_to_5": 68.14741406429343,
+      "mean_abs_3_to_5": 28.791178146016318,
+      "minimum": 11.0,
+      "missing": 0,
+      "participants": 117858,
+      "stability_n": 117617,
+      "within_rms_sd": 111.13802994878405
+    },
+    "iki_rmad": {
+      "between_sd": 0.061451348277080146,
+      "maximum": 1.0,
+      "mean_abs_1_to_5": 0.03934771603063085,
+      "mean_abs_3_to_5": 0.017296658763542843,
+      "minimum": 0.0,
+      "missing": 1,
+      "participants": 117858,
+      "stability_n": 117617,
+      "within_rms_sd": 0.058119134148309784
+    },
+    "iki_rmssd": {
+      "between_sd": 185.25345296497403,
+      "maximum": 13410.275070055255,
+      "mean_abs_1_to_5": 88.86079740875087,
+      "mean_abs_3_to_5": 27.343671826319923,
+      "minimum": 12.866015356163622,
+      "missing": 0,
+      "participants": 117858,
+      "stability_n": 117617,
+      "within_rms_sd": 248.56598046265904
+    },
+    "iki_std": {
+      "between_sd": 132.81598144440895,
+      "maximum": 10211.324398686324,
+      "mean_abs_1_to_5": 69.22141203644199,
+      "mean_abs_3_to_5": 20.50207546278661,
+      "minimum": 9.108964895514392,
+      "missing": 0,
+      "participants": 117858,
+      "stability_n": 117617,
+      "within_rms_sd": 208.23518554249551
+    },
+    "keys_per_min": {
+      "between_sd": 114.16207207392499,
+      "maximum": 2531.715388858246,
+      "mean_abs_1_to_5": 31.260623793249398,
+      "mean_abs_3_to_5": 13.396547905046992,
+      "minimum": 12.103020914020139,
+      "missing": 0,
+      "participants": 117858,
+      "stability_n": 117617,
+      "within_rms_sd": 48.26962222593859
+    },
+    "local_speed_median": {
+      "between_sd": 121.424382496196,
+      "maximum": 15000.0,
+      "mean_abs_1_to_5": 27.28145132813991,
+      "mean_abs_3_to_5": 12.19476335642511,
+      "minimum": 20.222446916076844,
+      "missing": 0,
+      "participants": 117858,
+      "stability_n": 117617,
+      "within_rms_sd": 45.83836493448599
+    },
+    "local_speed_std": {
+      "between_sd": 222.78854536395082,
+      "maximum": 27255.92542483236,
+      "mean_abs_1_to_5": 97.50776877004247,
+      "mean_abs_3_to_5": 20.318183008467788,
+      "minimum": 15.587298364019826,
+      "missing": 0,
+      "participants": 117858,
+      "stability_n": 117617,
+      "within_rms_sd": 409.5044269083167
+    },
+    "overlap_max": {
+      "between_sd": 347.66479827219035,
+      "maximum": 48679.0,
+      "mean_abs_1_to_5": 59.60346573990797,
+      "mean_abs_3_to_5": 17.41674889321609,
+      "minimum": 1.0,
+      "missing": 41331,
+      "participants": 117491,
+      "stability_n": 114521,
+      "within_rms_sd": 854.675935299328
+    },
+    "overlap_mean": {
+      "between_sd": 114.2860618493738,
+      "maximum": 41454.0,
+      "mean_abs_1_to_5": 17.30827237864396,
+      "mean_abs_3_to_5": 6.28057014109772,
+      "minimum": 1.0,
+      "missing": 41331,
+      "participants": 117491,
+      "stability_n": 114521,
+      "within_rms_sd": 203.02519714955343
+    },
+    "overlap_median": {
+      "between_sd": 104.44165739037632,
+      "maximum": 41454.0,
+      "mean_abs_1_to_5": 14.07319399935383,
+      "mean_abs_3_to_5": 5.758238663651208,
+      "minimum": 1.0,
+      "missing": 41331,
+      "participants": 117491,
+      "stability_n": 114521,
+      "within_rms_sd": 173.80796410711184
+    },
+    "pause_max": {
+      "between_sd": 883.8731472893064,
+      "maximum": 49859.0,
+      "mean_abs_1_to_5": 534.5481284290491,
+      "mean_abs_3_to_5": 193.5765726282072,
+      "minimum": 500.0,
+      "missing": 409193,
+      "participants": 116269,
+      "stability_n": 92409,
+      "within_rms_sd": 1601.535517170314
+    },
+    "pause_mean": {
+      "between_sd": 483.6371291871299,
+      "maximum": 48493.0,
+      "mean_abs_1_to_5": 169.4199284357599,
+      "mean_abs_3_to_5": 75.10010394108356,
+      "minimum": 500.0,
+      "missing": 409193,
+      "participants": 116269,
+      "stability_n": 92409,
+      "within_rms_sd": 801.4450636181112
+    },
+    "pause_median": {
+      "between_sd": 466.37380202280366,
+      "maximum": 48493.0,
+      "mean_abs_1_to_5": 133.20460398878896,
+      "mean_abs_3_to_5": 63.33288153751258,
+      "minimum": 500.0,
+      "missing": 409193,
+      "participants": 116269,
+      "stability_n": 92409,
+      "within_rms_sd": 768.5423162059673
+    },
+    "pause_ratio": {
+      "between_sd": 0.09879595178749986,
+      "maximum": 1.0,
+      "mean_abs_1_to_5": 0.02645924676191988,
+      "mean_abs_3_to_5": 0.011565716261043342,
+      "minimum": 0.0,
+      "missing": 0,
+      "participants": 117858,
+      "stability_n": 117617,
+      "within_rms_sd": 0.04261953479675765
+    },
+    "positive_max": {
+      "between_sd": 674.6356109974255,
+      "maximum": 49738.0,
+      "mean_abs_1_to_5": 430.9837394572167,
+      "mean_abs_3_to_5": 122.11598336960958,
+      "minimum": 1.0,
+      "missing": 45,
+      "participants": 117858,
+      "stability_n": 117616,
+      "within_rms_sd": 1058.2073359057592
+    },
+    "positive_mean": {
+      "between_sd": 103.5468273264117,
+      "maximum": 4919.755102040816,
+      "mean_abs_1_to_5": 31.334875366096995,
+      "mean_abs_3_to_5": 12.060030669910908,
+      "minimum": 1.0,
+      "missing": 45,
+      "participants": 117858,
+      "stability_n": 117616,
+      "within_rms_sd": 52.24444975506357
+    },
+    "positive_median": {
+      "between_sd": 63.754305841267104,
+      "maximum": 2903.0,
+      "mean_abs_1_to_5": 15.953380067337777,
+      "mean_abs_3_to_5": 6.907980206774589,
+      "minimum": 1.0,
+      "missing": 45,
+      "participants": 117858,
+      "stability_n": 117616,
+      "within_rms_sd": 28.97025864698446
+    },
+    "rollover_ratio": {
+      "between_sd": 0.16824231385757055,
+      "maximum": 1.0,
+      "mean_abs_1_to_5": 0.04249231812648057,
+      "mean_abs_3_to_5": 0.018748198089600814,
+      "minimum": 0.0,
+      "missing": 0,
+      "participants": 117858,
+      "stability_n": 117617,
+      "within_rms_sd": 0.06694696578199269
+    },
+    "rollover_run_max": {
+      "between_sd": 1.8544979667551424,
+      "maximum": 48.0,
+      "mean_abs_1_to_5": 0.5970990588095259,
+      "mean_abs_3_to_5": 0.2564170145472168,
+      "minimum": 0.0,
+      "missing": 0,
+      "participants": 117858,
+      "stability_n": 117617,
+      "within_rms_sd": 1.2054553781809523
+    },
+    "speed_change": {
+      "between_sd": 0.09005565143505102,
+      "maximum": 1.91741935483871,
+      "mean_abs_1_to_5": 0.05761695925350325,
+      "mean_abs_3_to_5": 0.02564840152665106,
+      "minimum": 0.0,
+      "missing": 1,
+      "participants": 117858,
+      "stability_n": 117617,
+      "within_rms_sd": 0.08382011322925745
+    },
+    "within_burst_median": {
+      "between_sd": 45.67380577834708,
+      "maximum": 496.0,
+      "mean_abs_1_to_5": 10.278333730104748,
+      "mean_abs_3_to_5": 4.575334138212488,
+      "minimum": 0.0,
+      "missing": 14,
+      "participants": 117858,
+      "stability_n": 117616,
+      "within_rms_sd": 16.095636285004762
+    },
+    "within_burst_std": {
+      "between_sd": 13.736271369472899,
+      "maximum": 205.01707245983198,
+      "mean_abs_1_to_5": 9.7069180655545,
+      "mean_abs_3_to_5": 4.370831452184695,
+      "minimum": 0.0,
+      "missing": 14,
+      "participants": 117858,
+      "stability_n": 117616,
+      "within_rms_sd": 14.126166591752494
+    }
+  },
+  "high_correlation": [
+    [
+      "hold_max",
+      "hold_std",
+      0.9796742698271078
+    ],
+    [
+      "iki_max",
+      "iki_std",
+      0.9652253857460035
+    ],
+    [
+      "iki_p25",
+      "iki_p10",
+      0.9539792088225019
+    ],
+    [
+      "iki_iqr",
+      "iki_p75",
+      0.975923808710946
+    ],
+    [
+      "flight_p75",
+      "iki_p75",
+      0.98210531130269
+    ],
+    [
+      "flight_p75",
+      "iki_iqr",
+      0.9617133072181003
+    ],
+    [
+      "flight_p90",
+      "iki_p90",
+      0.9896571768416573
+    ],
+    [
+      "flight_iqr",
+      "iki_p75",
+      0.9558915872612993
+    ],
+    [
+      "flight_iqr",
+      "iki_iqr",
+      0.9789579615996057
+    ],
+    [
+      "flight_iqr",
+      "flight_p75",
+      0.960364169162348
+    ],
+    [
+      "flight_mad",
+      "iki_mad",
+      0.9546454927637888
+    ],
+    [
+      "positive_mean",
+      "iki_mean",
+      0.9533961928770678
+    ],
+    [
+      "positive_mean",
+      "flight_mean",
+      0.9542635207354085
+    ],
+    [
+      "positive_max",
+      "flight_max",
+      1.0
+    ],
+    [
+      "overlap_max",
+      "flight_min",
+      -1.0
+    ],
+    [
+      "iki_rmssd",
+      "iki_std",
+      0.9796783932302439
+    ],
+    [
+      "pause_max",
+      "iki_std",
+      0.9635709171130356
+    ],
+    [
+      "pause_max",
+      "iki_max",
+      1.0
+    ]
+  ],
+  "peak_bytes": 1311588352,
+  "seconds": 25.28188187500018,
+  "training_vectors": 1745666
+}

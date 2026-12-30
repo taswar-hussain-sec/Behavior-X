@@ -1,0 +1,21 @@
+{
+  "ambiguous_section": 1141838,
+  "attempts": 1770225,
+  "encoding": 46358,
+  "gap_attempts": 776,
+  "gap_before": 803,
+  "long_hold": 139094,
+  "long_pause": 249039,
+  "missing_letter": 8282418,
+  "reordered": 0,
+  "rollover": 19387025,
+  "section_id_inversions": 5444,
+  "singleton": 0,
+  "tied_press": 5929,
+  "touch_previous": 20401,
+  "under_10": 0,
+  "under_15": 71,
+  "under_20": 41121,
+  "valid": 86196962,
+  "zero_hold": 7092
+}
